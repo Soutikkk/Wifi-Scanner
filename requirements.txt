@@ -1,0 +1,11 @@
+# WiFi Scanner Requirements
+#
+# This application is built using the Python 3 standard library.
+# No external package installations (e.g. pip) are required.
+#
+# Requires:
+# - Python 3.x
+# - Tkinter (usually bundled with Python; standard package 'python3-tk' on some Linux distros)
+#
+# Usage:
+# python wifi_scanner.py
