@@ -1,4 +1,5 @@
 # 📡 WiFi Scanner
+# (VibeCoded)
 
 A modern, responsive, and gorgeous cross-platform Python desktop application for scanning nearby WiFi networks. It features a sleek dark mode design using Python's standard `tkinter` library.
 
