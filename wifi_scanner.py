@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
 WiFi Scanner - Modern Python Desktop Application
-Author: Antigravity AI
 Description: A cross-platform WiFi network scanner written in Python 3 using Tkinter.
              Supports scanning on Windows (netsh) and Linux (nmcli), automatic sorting,
              searching/filtering, exporting to CSV, auto-refresh, connected network status,
@@ -398,7 +397,6 @@ def get_mock_networks() -> list[dict]:
     """
     return [
         {"ssid": "🚀 SpaceX_Starlink_5G", "security": "WPA3-Personal", "bssid": "00:25:9C:20:1C:32", "signal": 98, "band": "5 GHz", "channel": "149", "radio": "802.11ax"},
-        {"ssid": "_AirFiber-5G_", "security": "WPA2-Personal", "bssid": "34:CF:F6:DD:91:20", "signal": 92, "band": "5 GHz", "channel": "40", "radio": "802.11ac", "active": True},
         {"ssid": "Office_Secure_WiFi", "security": "WPA2-Enterprise", "bssid": "00:1E:E5:A2:3B:A0", "signal": 85, "band": "5 GHz", "channel": "36", "radio": "802.11ac"},
         {"ssid": "JioNet@Brainware", "security": "Open", "bssid": "A4:93:3F:8B:11:C4", "signal": 76, "band": "2.4 GHz", "channel": "6", "radio": "802.11n"},
         {"ssid": "moto g64 5G_Hotspot", "security": "WPA2-Personal", "bssid": "4A:D2:C3:FF:1E:AA", "signal": 70, "band": "5 GHz", "channel": "48", "radio": "802.11ax"},
@@ -408,6 +406,7 @@ def get_mock_networks() -> list[dict]:
         {"ssid": "<Hidden Network>", "security": "WPA2-Personal", "bssid": "11:22:33:44:55:66", "signal": 35, "band": "5 GHz", "channel": "44", "radio": "802.11n"},
         {"ssid": "Neighbour_WiFi_Guest", "security": "WPA2-Personal", "bssid": "F0:7D:68:AA:BB:CC", "signal": 25, "band": "2.4 GHz", "channel": "6", "radio": "802.11n"},
     ]
+
 
 
 # =====================================================================
@@ -736,6 +735,7 @@ class WifiScannerApp:
         )
         self.status_label.pack(fill="x")
 
+  
     # =====================================================================
     # SIGNAL BARS CONVERTER
     # =====================================================================
@@ -755,6 +755,7 @@ class WifiScannerApp:
         else:
             return "📶 ▕▕▕▕"
 
+  
     # =====================================================================
     # CORE SCAN THREADING & REFRESH LOGIC
     # =====================================================================
@@ -855,6 +856,7 @@ class WifiScannerApp:
                 fg=TEXT_SECONDARY
             )
 
+  
     # =====================================================================
     # SEARCH, FILTERING, SORTING
     # =====================================================================
@@ -939,6 +941,7 @@ class WifiScannerApp:
             fg=TEXT_SECONDARY
         )
 
+  
     # =====================================================================
     # ACTION HANDLERS & CALLBACKS
     # =====================================================================
